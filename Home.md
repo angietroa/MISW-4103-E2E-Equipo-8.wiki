@@ -1,5 +1,5 @@
 Universidad de los Andes
-<br>Facultad de Ingeniería
+<br>Departamento de Ingeniería de Sistemas y Computación
 <br>Maestría en Ingeniería de Software
 <br>**Curso:** Pruebas Automatizadas de Software
 <br>**Estudiantes:** Andrés Folleco, Angie Roa, Daniela Suárez, Esteban Heredia
