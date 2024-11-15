@@ -1,3 +1,5 @@
+**Inicio**
+
 **Semana 5 - Pruebas extremo a extremo**
 * [1. Funcionalidades bajo pruebas](https://github.com/angietroa/MISW-4103-E2E-Equipo-8/wiki/1.-Funcionalidades-bajo-pruebas)
 * [2. Escenarios de pruebas](https://github.com/angietroa/MISW-4103-E2E-Equipo-8/wiki/2.-Escenarios-de-pruebas)
