@@ -1,7 +1,7 @@
 **Universidad de los Andes**
 <br>**Maestría en Ingeniería de Software**
 <br>**Curso:** Pruebas Automatizadas de Software
-<br>**Estudiantes:**
+<br>**Integrantes:**
 |Estudiante|Correo|
 |---|---|
 |Andrés Folleco|oa.folleco41@uniandes.edu.co|
