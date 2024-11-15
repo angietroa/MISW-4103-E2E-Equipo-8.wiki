@@ -1,4 +1,5 @@
-**[Inicio](https://github.com/angietroa/MISW-4103-E2E-Equipo-8/wiki).**
+**Inicio**
+* [1. Página de inicio](https://github.com/angietroa/MISW-4103-E2E-Equipo-8/wiki)
 
 **Semana 5 - Pruebas extremo a extremo**
 * [1. Funcionalidades bajo pruebas](https://github.com/angietroa/MISW-4103-E2E-Equipo-8/wiki/1.-Funcionalidades-bajo-pruebas)
