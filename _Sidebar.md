@@ -7,6 +7,6 @@
 * [3. Pros y contras de las herramientas](https://github.com/angietroa/MISW-4103-E2E-Equipo-8/wiki/3.-Pros-y-contras-de-las-herramientas)
 
 **Semana 6 - Pruebas E2E y regresión visual**
-* [1. Funcionalidades y escenarios](semana6-funcionalidades-escenarios)
+* [1. Funcionalidades y escenarios](https://github.com/angietroa/MISW-4103-E2E-Equipo-8/wiki/Funcionalidades-y-escenarios-escogidos)
 * [2. Pros y contras de las herramientas para las VRT](semana6-pros-contras-herramientas)
 * [3. Enlaces](semana6-enlaces)
