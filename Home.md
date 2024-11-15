@@ -2,7 +2,7 @@
 <br>**Maestría en Ingeniería de Software**
 <br>**Curso:** Pruebas Automatizadas de Software
 <br>**Integrantes:**
-|Estudiante|Correo|
+|Nombre|Correo|
 |---|---|
 |Andrés Folleco|oa.folleco41@uniandes.edu.co|
 |Angie Roa|a.roap@uniandes.edu.co|
