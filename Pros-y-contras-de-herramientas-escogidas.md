@@ -11,5 +11,9 @@ Las herramientas escogidas para la el _Visual Regression Testing - VRT_ fueron *
 |Flexibilidad|- Pro: Puede adaptarse a diferentes escenarios visuales al ajustar los niveles de sensibilidad.|- Contra: Menos flexible para ignorar cambios menores como bordes suaves o degradados.|
 |Integración|- Contra: Requiere configuración adicional para integrarse con sistemas de automatización.|- Pro: Fácil integración con herramientas como Puppeteer y Cypress para pruebas end-to-end.|
 |Soporte comunitario	|- Contra: Menor documentación y ejemplos en comparación con otras herramientas.|- Pro: Comunidad activa y ejemplos disponibles en proyectos de código abierto.|
-
-
+|Soporte para pruebas visuales complejas	|- Contra: Menos eficiente en escenarios con múltiples capas o elementos dinámicos.	|- Pro: Maneja bien cambios en interfaces con detalles finos y diseños complejos.|
+|Compatibilidad con diferentes formatos de imagen	|- Pro: Soporta varios formatos como PNG y JPG, con buen manejo de compresión y calidad.	|- Contra: Limitado principalmente a imágenes en formato PNG.|
+|Detección de cambios dinámicos	|- Contra: Menos adecuada para detectar cambios sutiles en áreas con animaciones o sombras complejas.	|- Pro: Preciso en detectar incluso los cambios más mínimos en áreas específicas.|
+|Escalabilidad en proyectos grandes	|- Contra: Puede volverse lento o complejo en proyectos con cientos de imágenes.	|- Pro: Mejor rendimiento y capacidad de escalabilidad en grandes repositorios de imágenes.|
+|Métricas y análisis	|- Pro: Ofrece métricas como porcentaje de diferencia y mapas de calor visualmente intuitivos.	|- Contra: Solo ofrece métricas básicas de comparación y requiere herramientas externas para análisis avanzado.|
+|Configuración inicial	|- Pro: Requiere poca configuración para comenzar con comparaciones simples.	|- Contra: Configuración inicial más técnica, especialmente al integrarse con otras herramientas.|
