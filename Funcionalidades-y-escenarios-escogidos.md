@@ -9,15 +9,15 @@
 |F005|Editar página|Permite a un usuario autenticado modificar el contenido de una página previamente creada. El usuario puede cambiar el título, contenido, y otros detalles. La funcionalidad debe asegurar que los datos ingresados sean válidos y que los cambios se guarden correctamente. El sistema debe permitir al usuario ver la página actualizada después de guardar los cambios.|
 
 ## Escenarios escogidos para VRT:
-|Id Funcionalidad|Id Escenario|Descripción|
-|---|---|---|
-|F001|	E001	|Crear post con solo textos|
-|F001|	E002	|Crear post con solo imágenes|
-|F001|	E003	|Crear post con HTML|
-|F002|	E007	|Crear página con Markdown|
-|F002|	E009	|Crear página adjuntando un archivo|
-|F003|	E012	|Crear tag con nombre y demás atributos|
-|F003|	E013	|Crear tag con metadata|
-|F004|	E016	|Crear miembro con todos sus atributos|
-|F005|	E018	|Editar fecha de publicación de página|
-|F005|	E020	|Editar URL de la página|
+|Id Funcionalidad|Id Escenario|Descripción|Implementado Kraken|Implementado Cypress
+|---|---|---|---|---|
+|F001|	E001	|Crear post con solo textos|Si|Si|
+|F001|	E002	|Crear post con solo imágenes|Si|Si|
+|F001|	E003	|Crear post con HTML|Si|Si|
+|F002|	E007	|Crear página con Markdown|Si|Si|
+|F002|	E009	|Crear página adjuntando un archivo|Si|Si|
+|F003|	E012	|Crear tag con nombre y demás atributos|Si|Si|
+|F003|	E013	|Crear tag con metadata|Si|Si|
+|F004|	E016	|Crear miembro con todos sus atributos|Si|Si|
+|F005|	E018	|Editar fecha de publicación de página|Si|Si|
+|F005|	E020	|Editar URL de la página|Si|Si|
