@@ -6,4 +6,4 @@
 **Escenarios:**
 
 |Id. Funcionalidad|Id. Escenario|Escenario|Estrategia|Issue|Responsable|
-|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|
