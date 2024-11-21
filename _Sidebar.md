@@ -10,3 +10,6 @@
 * [1. Funcionalidades y escenarios](https://github.com/angietroa/MISW-4103-E2E-Equipo-8/wiki/Funcionalidades-y-escenarios-escogidos)
 * [2. Pros y contras de las herramientas para las VRT](https://github.com/angietroa/MISW-4103-E2E-Equipo-8/wiki/Pros-y-contras-de-herramientas-escogidas)
 * [3. Enlaces](https://github.com/angietroa/MISW-4103-E2E-Equipo-8/wiki/Enlaces)
+
+**Semana 7 - Generación de datos**
+* [1. Escenarios de pruebas](semana7-escenarios)
