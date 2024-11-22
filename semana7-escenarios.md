@@ -2,6 +2,10 @@
 
 |Id|Nombre|Descripción|
 |---|---|---|
+| F002             | Crear post | Permite a los usuarios añadir nuevas publicaciones en la plataforma. Esta funcionalidad facilita la creación de contenido que puede ser compartido con otros usuarios
+
+
+</div></b>
 
 **Escenarios:**
 
