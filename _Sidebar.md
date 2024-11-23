@@ -13,3 +13,5 @@
 
 **Semana 7 - Generación de datos**
 * [1. Escenarios de pruebas](semana7-escenarios)
+* [2. Estrategias usadas](semana7-estrategias)
+* [3. Enlaces](semana7-enlaces)
