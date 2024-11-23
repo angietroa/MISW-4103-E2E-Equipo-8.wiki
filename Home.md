@@ -9,4 +9,4 @@
 |Daniela Suárez|cd.suarez@uniandes.edu.co|
 |Esteban Heredia|e.herediar@uniandes.edu.co|
 
-<br>Este repositorio contiene el código fuente correspondiente a las actividades de la semana 5 y semana 6.
+<br>Este repositorio contiene el código fuente correspondiente a las actividades de la semana 5, semana 6 y semana 7.
