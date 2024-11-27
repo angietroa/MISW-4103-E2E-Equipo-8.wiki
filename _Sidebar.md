@@ -15,3 +15,5 @@
 * [1. Escenarios de pruebas](semana7-escenarios)
 * [2. Estrategias usadas](semana7-estrategias)
 * [3. Enlaces](semana7-enlaces)
+
+**Semana 8 - Proyecto
