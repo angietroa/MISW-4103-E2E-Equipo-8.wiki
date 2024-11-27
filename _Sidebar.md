@@ -16,4 +16,4 @@
 * [2. Estrategias usadas](semana7-estrategias)
 * [3. Enlaces](semana7-enlaces)
 
-**Semana 8 - Proyecto
+**Semana 8 - Proyecto**
