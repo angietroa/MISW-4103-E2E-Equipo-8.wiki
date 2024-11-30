@@ -17,3 +17,5 @@
 * [3. Enlaces](semana7-enlaces)
 
 **Semana 8 - Proyecto**
+* [1. Funcionalidades y escenarios](semana8-escenarios)
+* [2. Enlaces](semana8-enlaces)
