@@ -1,0 +1,1 @@
+Las funcionalidades escogidos y usados para la estrategia de pruebas son los siguientes: [funcionalidades y escenarios](https://docs.google.com/spreadsheets/d/1W8ictdlsVVFOWkDrnRvQidbBdfchoH2G9qcTKcF7beU/edit?usp=sharing).
