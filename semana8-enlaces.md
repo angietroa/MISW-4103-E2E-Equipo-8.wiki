@@ -1,6 +1,6 @@
 # Enlaces
 * [Estrategia de pruebas](https://docs.google.com/document/d/1HMZWi9nYXGMQovCbXDGfS7peH-HEZdhH/edit?usp=sharing&ouid=117539948100066356800&rtpof=true&sd=true)
-* [Video explicación estrategia]()
+* [Video explicación estrategia](https://www.youtube.com/watch?v=QtayUDYoVhQ&ab_channel=EstebanHeredia)
 * [Retrospectiva DAKI](https://lucid.app/lucidchart/56103ba8-6245-4a8a-b23e-8b61a6cb7b47/view)
 
 ## Semana 1
